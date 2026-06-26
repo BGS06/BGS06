@@ -9,7 +9,7 @@
 
 ### About Me & My Focus
 
-* **Education:** Undergraduate Informatics student at **Telkom University**.
+* **Education:** Undergraduate Informatics student at **Telkom University Surabaya**.
 * **Core Expertise:** Multi-language development specializing in structural and robust backend architectures (**Java, Go, Python, C/C++, C#, PHP, and Dart**).
 * **Special Interest:** Applying **Artificial Intelligence & Machine Learning** models to solve logistical bottlenecks and medical data challenges.
 * **UI/UX Philosophy:** Believer in clean, modular, and user-centric designs. I prototype systematically in **Figma** before converting concepts into functional code.
